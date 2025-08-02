@@ -10,7 +10,7 @@ TERM
 
 **判別器 (Discriminator, D)**	判斷輸入資料是真實的還是生成的，目的是「抓出假資料」
 
-TOP-K  和 TOP-P的差異
+* TOP-K  和 TOP-P的差異
 
 TOP-K 選擇機率最高的前K個詞
 
